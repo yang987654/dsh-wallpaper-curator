@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <defs>
+    <linearGradient id="curator-backdrop" x1="44" y1="34" x2="602" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#162238"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0d141d"/>
+    </linearGradient>
+    <linearGradient id="curator-night" x1="150" y1="72" x2="366" y2="234" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24365b"/>
+      <stop offset="0.58" stop-color="#17233e"/>
+      <stop offset="1" stop-color="#231b2b"/>
+    </linearGradient>
+    <linearGradient id="curator-dawn" x1="404" y1="70" x2="592" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f1a768"/>
+      <stop offset="0.52" stop-color="#ca6a78"/>
+      <stop offset="1" stop-color="#4b3b72"/>
+    </linearGradient>
+    <linearGradient id="curator-meadow" x1="404" y1="140" x2="592" y2="184" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#89c8b1"/>
+      <stop offset="0.56" stop-color="#3b9a86"/>
+      <stop offset="1" stop-color="#1e5e68"/>
+    </linearGradient>
+    <linearGradient id="curator-lake" x1="404" y1="202" x2="592" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8acbe6"/>
+      <stop offset="0.54" stop-color="#438bd1"/>
+      <stop offset="1" stop-color="#245393"/>
+    </linearGradient>
+    <clipPath id="curator-card-main"><rect x="122" y="62" width="244" height="176" rx="16"/></clipPath>
+    <clipPath id="curator-card-one"><rect x="394" y="62" width="210" height="48" rx="11"/></clipPath>
+    <clipPath id="curator-card-two"><rect x="394" y="126" width="210" height="48" rx="11"/></clipPath>
+    <clipPath id="curator-card-three"><rect x="394" y="190" width="210" height="48" rx="11"/></clipPath>
+  </defs>
+
+  <rect x="20" y="20" width="600" height="260" rx="24" fill="url(#curator-backdrop)"/>
+  <rect x="20.75" y="20.75" width="598.5" height="258.5" rx="23.25" stroke="#486181" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <rect x="42" y="42" width="56" height="216" rx="16" fill="#1b2a40"/>
+  <rect x="55" y="58" width="30" height="30" rx="9" fill="#233954"/>
+  <rect x="61" y="64" width="18" height="18" rx="4" stroke="#7eb5f3" stroke-width="2"/>
+  <circle cx="72.5" cy="69" r="2" fill="#f0b460"/>
+  <path d="M63 78L68 73L71.5 76L76 71.5" stroke="#7ed9c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="55" y="99" width="30" height="30" rx="9" fill="#2a3856"/>
+  <path d="M70 105L72.2 110.2L77.5 112.5L72.2 114.8L70 120L67.8 114.8L62.5 112.5L67.8 110.2Z" fill="#f4c36d"/>
+  <path d="M80.5 121.5L81.5 124.2L84.2 125.2L81.5 126.2L80.5 128.9L79.5 126.2L76.8 125.2L79.5 124.2Z" fill="#b7a9ff"/>
+  <circle cx="70" cy="234" r="11" fill="#314765"/>
+  <path d="M65.5 234C67.8 229.8 72.2 229.8 74.5 234C72.2 238.2 67.8 238.2 65.5 234Z" fill="#91ddd0"/>
+
+  <g clip-path="url(#curator-card-main)">
+    <rect x="122" y="62" width="244" height="176" fill="url(#curator-night)"/>
+    <circle cx="315" cy="103" r="43" fill="#f4ead8" fill-opacity="0.93"/>
+    <circle cx="299" cy="96" r="36" fill="#d9d5d1" fill-opacity="0.3"/>
+    <circle cx="333" cy="88" r="9" fill="#f7f0e2" fill-opacity="0.65"/>
+    <path d="M122 195L155 150L182 173L213 132L256 188L287 157L324 201L366 168V238H122Z" fill="#101824"/>
+    <path d="M122 212L165 183L204 207L241 175L281 211L315 189L366 218V238H122Z" fill="#1d2d39"/>
+    <path d="M214 238L224 178L232 170L238 184L249 238Z" fill="#0b1019"/>
+    <path d="M236 183L270 170L242 187Z" fill="#a52d3d"/>
+    <path d="M232 198C227 191 216 193 219 203C222 211 232 214 238 208C244 214 254 211 257 203C260 193 249 191 244 198Z" fill="#d94d55"/>
+    <path d="M238 187V211" stroke="#5c1828" stroke-width="3" stroke-linecap="round"/>
+    <path d="M142 106L145.4 114.6L154 118L145.4 121.4L142 130L138.6 121.4L130 118L138.6 114.6Z" fill="#f7dfae" fill-opacity="0.9"/>
+    <circle cx="178" cy="91" r="2.2" fill="#cbd9ff"/>
+    <circle cx="202" cy="105" r="1.8" fill="#cbd9ff"/>
+    <circle cx="260" cy="77" r="2" fill="#cbd9ff"/>
+  </g>
+  <rect x="122.75" y="62.75" width="242.5" height="174.5" rx="15.25" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <g clip-path="url(#curator-card-one)">
+    <rect x="394" y="62" width="210" height="48" fill="url(#curator-dawn)"/>
+    <circle cx="430" cy="98" r="19" fill="#ffe7b4" fill-opacity="0.82"/>
+    <path d="M394 108L435 72L465 97L502 70L548 102L604 79V112H394Z" fill="#3c335e" fill-opacity="0.72"/>
+    <path d="M394 112L451 89L495 104L548 82L604 105V112H394Z" fill="#222b46"/>
+  </g>
+  <rect x="394.5" y="62.5" width="209" height="47" rx="10.5" stroke="#ffffff" stroke-opacity="0.22"/>
+
+  <g clip-path="url(#curator-card-two)">
+    <rect x="394" y="126" width="210" height="48" fill="url(#curator-meadow)"/>
+    <circle cx="566" cy="137" r="10" fill="#fff1c2"/>
+    <path d="M394 168C429 132 452 142 482 157C514 129 546 134 604 160V178H394Z" fill="#164d59" fill-opacity="0.82"/>
+    <path d="M394 178C431 152 476 163 512 172C543 156 575 153 604 164V178H394Z" fill="#0f3b48"/>
+    <path d="M416 154C429 143 440 143 452 150" stroke="#d7f3df" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <rect x="394.5" y="126.5" width="209" height="47" rx="10.5" stroke="#ffffff" stroke-opacity="0.22"/>
+
+  <g clip-path="url(#curator-card-three)">
+    <rect x="394" y="190" width="210" height="48" fill="url(#curator-lake)"/>
+    <path d="M394 207L435 187L468 203L507 179L549 199L604 183V240H394Z" fill="#1b4d7b" fill-opacity="0.88"/>
+    <path d="M394 220C448 211 502 230 604 214V240H394Z" fill="#153d70"/>
+    <path d="M430 194L452 197L437 201Z" fill="#e9f4ff" fill-opacity="0.72"/>
+    <path d="M496 187L524 190L507 195Z" fill="#edf7ff" fill-opacity="0.68"/>
+    <path d="M420 224C464 219 518 220 568 225" stroke="#a9d9fa" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <rect x="394.5" y="190.5" width="209" height="47" rx="10.5" stroke="#ffffff" stroke-opacity="0.22"/>
+
+  <circle cx="598" cy="238" r="22" fill="#e9a94c"/>
+  <circle cx="598" cy="238" r="22" stroke="#152238" stroke-width="3"/>
+  <path d="M598 225L601.6 234.4L611 238L601.6 241.6L598 251L594.4 241.6L585 238L594.4 234.4Z" fill="#152238"/>
+</svg>

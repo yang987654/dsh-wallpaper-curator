@@ -1,0 +1,80 @@
+{
+  "name": "dsh-wallpaper-curator",
+  "version": "0.6.0",
+  "description": "Windows wallpaper rotation manager for DeepSeek Harness with local photo preparation, AI-assisted wallpaper recommendations and reversible 30-minute desktop trials.",
+  "license": "MIT",
+  "author": "yang987654",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "wallpaper",
+    "wallpaper-rotator",
+    "windows",
+    "ai"
+  ],
+  "os": [
+    "win32"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=18",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "core.js",
+    "windows.js",
+    "images.js",
+    "image_pipeline.py",
+    "recommend.js",
+    "preview.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "docs",
+    "LICENSE",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/core.test.mjs test/recommend.test.mjs test/preview.test.mjs",
+    "test:python": "python -X utf8 -m unittest discover -s test -p \"test_image_pipeline.py\" -v",
+    "check": "node scripts/check-release.mjs",
+    "pack:release": "node scripts/pack-release.mjs",
+    "prepack": "node scripts/check-release.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yang987654/dsh-wallpaper-curator.git"
+  },
+  "homepage": "https://github.com/yang987654/dsh-wallpaper-curator#readme",
+  "bugs": {
+    "url": "https://github.com/yang987654/dsh-wallpaper-curator/issues"
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: wallpaper-curator
+      name: dsh-wallpaper-curator
+      config: {}

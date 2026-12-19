@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+node_modules/
+release/*.tgz
+release/SHA256SUMS.txt
+.DS_Store
+Thumbs.db
+*.tmp
