@@ -2,7 +2,7 @@
 
 - [x] I added **one file** at `data/plugins/yang987654__dsh-wallpaper-curator.yml` — this PR contains no other directory changes.
 - [x] My repository's `package.json` declares **`dsh.bundle`** (`./cordis.patch.yml`) as well as `dsh.client` for the browser UI.
-- [ ] My repo is at least **1 day old** — created 2026-12-19 15:21 Beijing time; tick this when opening the PR after 2026-12-20 15:21.
+- [x] My repo is at least **1 day old** — created 2026-12-19 15:21 Beijing time.
 - [x] `category: ui` is appropriate for the sidebar manager, preview and dialogs.
 - [x] The descriptions state only functionality, with no superlatives or marketing claims.
 - [x] My repo has the **`dsh-plugin`** topic.
